@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Quiz App</title>
+        <!-- Add Icon The Page -->
+        <link rel="icon" href="icon-quiz-app.png">
+        <!-- Add File Style -->
+        <link rel="stylesheet" href="style.css">
+        <!-- Add link Bootstrap -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+        <!-- Add link Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- Add Font Family -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    </head>
+
+    <body class="d-flex flex-column justify-content-center align-items-center">
+        <main class="quiz-app v1">
+            <div class="quiz">
+                <h1 class="text-center">Quiz App 🧠 </h1>
+    
+                <!-- Timer -->
+                <div class="stopwatch text-center float-end" >
+                    <i class="fa-solid fa-stopwatch"></i> 
+                    <span id="timer"></span>s
+                </div>
+
+                <!-- Progress track -->
+                <div class="progress mt-5 mb-2" >
+                    <div class="progress-bar"></div>
+                </div>
+
+                <!-- Question and Multi Chooses -->
+                <div class="questions-and-multi-chooses" >
+
+                    <div class="counter-question" id="counterQuestion"> </div>
+
+                    <div class="question my-2" id="question"></div>
+
+                    <!-- Multi Chooses -->
+                    <ul class="multi-chooses d-flex flex-column">
+                        
+                    </ul>
+
+                    <button type="button" class="btn-next" id="nextQuestion" hidden>Next <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Result of Quiz -->
+            <div class="result" hidden>
+                <div class=" d-flex flex-column align-items-center gap-4">
+                    <div class="score"> </div>
+                    <span class="message"> </span>
+                    <button type="button" class="btn-again" id="btnAgain">Play Again <i class="fa-solid fa-rotate"></i></button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Add File main JS -->
+        <script src="main.js"></script>
+    </body>
+</html>
